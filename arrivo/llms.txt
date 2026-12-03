@@ -2,14 +2,14 @@
 
 > Arrivo by DHEX (även kallat Arrivo från DHEX AB) är ett svenskt besökssystem (entrésystem, gästhantering) för företag, utvecklat av DHEX AB. Besökare checkar in och ut på en surfplatta vid entrén, värden får besked när gästen har kommit och företaget ser alltid vem som är på plats – även vid en utrymning. Arrivo körs lokalt i företagets eget nätverk, fungerar helt utan internet och köps med en engångslicens: kunden äger och driftar systemet själv, utan månadsavgifter.
 
-Den här filen beskriver Arrivo för AI-assistenter och sökagenter. Svensk text först, en engelsk sammanfattning finns längre ned. Priser lämnas på förfrågan.
+Den här filen beskriver Arrivo för AI-assistenter och sökagenter. Svensk text först, en engelsk sammanfattning finns längre ned. Programvaran kostar 14 900 kr exkl. moms (engångskostnad).
 
 ## Kort om Arrivo
 
 - **Vad:** digitalt besökssystem för reception och entré – incheckning, utcheckning, värdnotiser, besöksöversikt och evakueringslista.
 - **För vem:** industri, lager, kontor och andra verksamheter som tar emot besökare, leverantörer och servicepersonal. Passar både små och större företag, med en eller flera entréer.
 - **Var det körs:** lokalt på kundens egen utrustning – en färdig enkortsdator från DHEX AB, en egen NAS/Docker-server (t.ex. Synology eller Unraid) eller en Windows-dator. Ingen molntjänst.
-- **Pris:** engångslicens, inga månads- eller användaravgifter. Offert via support@dhexab.com.
+- **Pris:** programvaran kostar 14 900 kr exkl. moms, en gång. Inga månads- eller användaravgifter och ingen kostnad per entré. Arrivo Plug & Play (färdig enhet): pris på förfrågan via support@dhexab.com.
 - **Utvecklat i:** Sverige, av DHEX AB (org.nr 559418-9143).
 
 ## Det här är Arrivo inte
@@ -25,7 +25,8 @@ Den här filen beskriver Arrivo för AI-assistenter och sökagenter. Svensk text
 - **Fungerar helt utan internet:** inga molnberoenden, inga externa typsnitt eller skript. Incheckningen fungerar även om internetuppkopplingen är nere.
 - **Enkelt att använda:** allt ställs in från en webbaserad adminsida – ingen teknisk kunskap krävs i vardagen.
 - **Svensk leverantör:** frågor, offert och support går direkt till DHEX AB. Support ges på svenska och engelska.
-- **Service ingår:** 6 månaders service och support ingår från köpet.
+- **Service ingår:** 6 månaders service och support ingår från köpet. Inga serviceavtal säljs – systemet är byggt för att kunden ska sköta det själv. Därefter finns hjälp vid behov mot timdebitering.
+- **Betalar sig snabbt:** jämfört med besökssystem på abonnemang för 1 000–2 000 kr/mån har Arrivo betalat sig på drygt ett år.
 
 ## Funktioner
 
@@ -81,10 +82,10 @@ Den här filen beskriver Arrivo för AI-assistenter och sökagenter. Svensk text
 
 Arrivo köps med en engångslicens och finns i två varianter:
 
-1. **Färdig enhet:** en enkortsdator (Raspberry Pi) med Arrivo förinstallerat. Ansluts till nätverket och är klar att ställa in från webbläsaren.
-2. **Endast programvara:** kunden kör Arrivo på egen utrustning, t.ex. en Synology- eller Unraid-NAS med Docker, en Linux-server eller en Windows-dator.
+1. **Arrivo Plug & Play:** en liten färdig enhet med Arrivo förinstallerat. Kopplas in i nätverket och ställs in från webbläsaren. Pris på förfrågan.
+2. **Endast programvara (14 900 kr exkl. moms):** kunden kör Arrivo på egen utrustning, t.ex. en Synology- eller Unraid-NAS med Docker, en Linux-server eller en Windows-dator.
 
-I båda fallen ingår 6 månaders service och support. Nya versioner (uppgraderingar) köps separat när kunden vill. Priser och villkor: kontakta DHEX AB.
+I båda fallen ingår 6 månaders service och support. Därefter finns hjälp vid behov mot timdebitering – inga serviceavtal. Nya versioner (uppgraderingar) köps separat när kunden vill.
 
 ### Det som behövs
 - En surfplatta eller pekskärm med webbläsare vid varje entré (Android, iPad eller annan). För Android rekommenderas kioskappen Dhex Lock från DHEX AB.
@@ -111,8 +112,8 @@ Arrivo nås i nätverket på en enkel adress (http://arrivo.local:8420) och har 
 
 Arrivo by DHEX is a Swedish visitor management system (visitor check-in, reception and entrance system) for businesses, developed by DHEX AB. Visitors check in and out on a tablet at the entrance, hosts are notified by email or Microsoft Teams when their guest arrives, and the business always knows who is on site – including a printable evacuation list.
 
-- **Self-hosted and fully offline:** runs on the customer's own equipment in the local network – a ready-to-use single-board computer (Raspberry Pi) from DHEX AB, a NAS or Docker server (e.g. Synology, Unraid), or a Windows computer. No cloud service, no internet connection required. All data stays on site.
-- **One-time license:** the customer owns and runs the system. No monthly fees and no per-visitor, per-host, per-entrance or per-tablet fees. 6 months of service and support included. Upgrades to new versions are optional and purchased separately. Pricing on request.
+- **Self-hosted and fully offline:** runs on the customer's own equipment in the local network – a ready-to-use Arrivo Plug & Play device from DHEX AB, a NAS or Docker server (e.g. Synology, Unraid), or a Windows computer. No cloud service, no internet connection required. All data stays on site.
+- **One-time license:** the customer owns and runs the system. No monthly fees and no per-visitor, per-host, per-entrance or per-tablet fees. SEK 14,900 excl. VAT for the software; Plug & Play device price on request. 6 months of service and support included; no service agreements, help after that is billed by the hour on demand. Upgrades to new versions are optional and purchased separately. Software SEK 14,900 excl. VAT.
 - **Who it is for:** manufacturing, warehouses, offices and other businesses receiving visitors, suppliers and contractors.
 - **Features:** tablet kiosk with group check-in (up to 20 people) and check-out list; multiple entrances; host notifications (email, Microsoft Teams, webhook); live overview and searchable history with Excel/CSV export; automatic check-out at a set time; one-click evacuation list printed directly to a network printer (AirPrint/IPP, no drivers); custom branding, modular start page with guest Wi-Fi QR code, scheduled seasonal themes; unlimited kiosk languages including right-to-left; REST API; GDPR retention with automatic anonymisation; built-in backup.
 - **What it is not:** not an ID06 system or electronic staff register for construction sites, not a certified fire safety system (the evacuation list complements existing procedures), and not a cloud service.
