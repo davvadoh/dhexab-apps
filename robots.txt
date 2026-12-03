@@ -1,0 +1,5 @@
+# dhexab.com – alla sökmotorer och AI-assistenter är välkomna
+User-agent: *
+Allow: /
+
+Sitemap: https://dhexab.com/sitemap.xml

@@ -1,0 +1,13 @@
+# DHEX AB
+
+> DHEX AB (org.nr 559418-9143) är en svensk mjukvarustudio grundad 2023. Vi utvecklar affärsprogramvara, mobilappar för Android och iOS samt skräddarsydda lokala lösningar. Support ges på svenska och engelska via support@dhexab.com.
+
+## Produkter
+
+- [Arrivo by DHEX](https://dhexab.com/arrivo/sv/): svenskt besökssystem (entrésystem, gästhantering) för företag. Lokal drift, flera entréer, värdnotiser, utrymningslista. Engångslicens utan månadsavgifter, 6 månaders service och support ingår. Mer detaljer: [arrivo/llms.txt](https://dhexab.com/arrivo/llms.txt)
+- [Dhex Lock](https://dhexab.com/dhex-lock/): kioskläge-app för Android som låser en surfplatta eller telefon till en webbsida, en app eller en medieloop. Har ett lokalt API.
+- Cookie Blaster: blockpussel för barn till Android och iOS. Fungerar offline, inga konton, inga köp i appen.
+
+## English summary
+
+DHEX AB is a Swedish software studio (founded 2023, org. no. 559418-9143). Products: Arrivo by DHEX, a self-hosted visitor management system with a one-time licence and support in Swedish and English ([details](https://dhexab.com/arrivo/)); Dhex Lock, an Android kiosk mode app; and Cookie Blaster, a kids' puzzle game. Contact: support@dhexab.com

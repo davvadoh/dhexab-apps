@@ -4,62 +4,88 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Arrivo – Besökssystem för företag | DHEX AB</title>
-<meta content="Arrivo är ett svenskt besökssystem från DHEX AB med lokal drift, in- och utcheckning, värdnotiser, historik, utrymningslistor och engångslicens utan månadsavgifter." name="description"/>
+<title>Arrivo by DHEX – Besökssystem för företag | DHEX AB</title>
+<meta content="Arrivo by DHEX är ett svenskt besökssystem (entrésystem) med lokal drift, in- och utcheckning, flera entréer, värdnotiser och utrymningslistor. Engångslicens utan månadsavgifter. Support på svenska och engelska." name="description"/>
 <meta content="index,follow" name="robots"/>
 <link href="https://dhexab.com/arrivo/sv/" rel="canonical"/>
 <link href="https://dhexab.com/arrivo/sv/" hreflang="sv" rel="alternate"/>
 <link href="https://dhexab.com/arrivo/" hreflang="en" rel="alternate"/>
 <link href="https://dhexab.com/arrivo/" hreflang="x-default" rel="alternate"/>
 <meta content="website" property="og:type"/>
-<meta content="Arrivo – Besökssystem för företag | DHEX AB" property="og:title"/>
-<meta content="Ett lokalt installerat besökssystem för företag med incheckning, värdnotiser, historik, utrymningslistor och anpassningsbar kiosk." property="og:description"/>
+<meta content="Arrivo by DHEX – Besökssystem för företag | DHEX AB" property="og:title"/>
+<meta content="Svenskt besökssystem från DHEX AB med incheckning, flera entréer, värdnotiser och utrymningslistor. Engångskostnad utan månadsavgifter. Support på svenska och engelska." property="og:description"/>
 <meta content="https://dhexab.com/arrivo/sv/" property="og:url"/>
-<meta content="https://dhexab.com/arrivo/sv/assets/arrivo-logo.png" property="og:image"/>
+<meta content="https://dhexab.com/arrivo/assets/arrivo-logo.png" property="og:image"/>
+<link href="/arrivo/assets/arrivo-icon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/arrivo/assets/arrivo-icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/arrivo/assets/apple-touch-icon.png" rel="apple-touch-icon"/>
 <meta content="#12352B" name="theme-color"/>
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "@id": "https://dhexab.com/arrivo/sv/#software",
-    "name": "Arrivo",
-    "applicationCategory": "BusinessApplication",
-    "applicationSubCategory": "Besökssystem",
-    "image": "https://dhexab.com/arrivo/sv/assets/arrivo-logo.png",
-    "publisher": {
-      "@type": "Organization",
-      "@id": "https://dhexab.com/#organization",
-      "name": "DHEX AB",
-      "url": "https://dhexab.com/",
-      "email": "sales@dhexab.com",
-      "identifier": "559418-9143"
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://dhexab.com/arrivo/sv/#software",
+  "name": "Arrivo by DHEX",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "Besökssystem",
+  "image": "https://dhexab.com/arrivo/assets/arrivo-logo.png",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://dhexab.com/#organization",
+    "name": "DHEX AB",
+    "url": "https://dhexab.com/",
+    "email": "sales@dhexab.com",
+    "identifier": "559418-9143",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "SE"
     },
-    "softwareRequirements": "Lokal installation på kompatibel Raspberry Pi, Docker/Linux-server, NAS eller Windows-dator; lokalt nätverk och webbläsare för besökskiosk. Internet krävs endast för externa e-post- och Teams-notiser.",
-    "license": {
-      "@type": "CreativeWork",
-      "name": "Arrivo kommersiell engångslicens",
-      "description": "Engångslicens utan månadsavgifter. Pris på förfrågan. Framtida större versionsuppgraderingar kan köpas separat."
-    },
-    "isAccessibleForFree": false,
-    "inLanguage": "sv",
-    "url": "https://dhexab.com/arrivo/sv/",
-    "description": "Arrivo är ett svenskt, lokalt installerat besökssystem för företag. Det erbjuder in- och utcheckning, värdnotiser, besöksöversikt, historik och utrymningslistor. Engångslicens utan månadsavgifter.",
-    "featureList": [
-      "Besöksincheckning och utcheckning på surfplatta",
-      "Gruppincheckning för upp till 20 besökare",
-      "Flera entréer och egna kioskadresser",
-      "Värdnotiser via e-post, Microsoft Teams eller webhook",
-      "Översikt över aktuella besökare och sökbar historik",
-      "Import och export i Excel och CSV",
-      "Utrymningslista för utskrift via IPP/AirPrint och som PDF",
-      "Egen logga, färger, språk och anpassad startsida",
-      "REST API med API-nycklar",
-      "Gallring och anonymisering enligt GDPR",
-      "Lokal drift utan internet för kärnfunktioner",
-      "Inbyggd backup och återställning"
-    ]
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "email": "support@dhexab.com",
+      "availableLanguage": [
+        "Swedish",
+        "English"
+      ],
+      "areaServed": "SE"
+    }
+  },
+  "softwareRequirements": "Lokal installation på kompatibel Raspberry Pi, Docker/Linux-server, NAS eller Windows-dator; lokalt nätverk och webbläsare för besökskiosk. Internet krävs endast för externa e-post- och Teams-notiser.",
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Arrivo kommersiell engångslicens",
+    "description": "Engångslicens utan månadsavgifter. Pris på förfrågan. Sex månaders service och support ingår. Framtida större versionsuppgraderingar kan köpas separat."
+  },
+  "isAccessibleForFree": false,
+  "inLanguage": "sv",
+  "url": "https://dhexab.com/arrivo/sv/",
+  "description": "Arrivo by DHEX är ett svenskt, lokalt installerat besökssystem (entrésystem, gästhantering) för företag. Det erbjuder in- och utcheckning, flera entréer, värdnotiser, besöksöversikt, historik och utrymningslistor. Engångslicens utan månadsavgifter. Sex månaders service och support på svenska och engelska ingår.",
+  "featureList": [
+    "Besöksincheckning och utcheckning på surfplatta",
+    "Gruppincheckning för upp till 20 besökare",
+    "Flera entréer och egna kioskadresser",
+    "Värdnotiser via e-post, Microsoft Teams eller webhook",
+    "Översikt över aktuella besökare och sökbar historik",
+    "Import och export i Excel och CSV",
+    "Utrymningslista för utskrift via IPP/AirPrint och som PDF",
+    "Egen logga, färger, språk och anpassad startsida",
+    "REST API med API-nycklar",
+    "Gallring och anonymisering enligt GDPR",
+    "Lokal drift utan internet för kärnfunktioner",
+    "Inbyggd backup och återställning",
+    "Support på svenska och engelska från DHEX AB"
+  ],
+  "alternateName": [
+    "Arrivo",
+    "Arrivo från DHEX AB"
+  ],
+  "brand": {
+    "@type": "Brand",
+    "name": "Arrivo by DHEX"
   }
-  </script>
+}
+</script>
 <style>
     :root{
       --forest:#12352B;
@@ -306,22 +332,22 @@
 </nav>
 <div class="hero">
 <div>
-<span class="eyebrow">Besökssystem från DHEX AB · Byggt i Sverige</span>
+<span class="eyebrow">Arrivo by DHEX · Besökssystem utvecklat i Sverige</span>
 <h1>Ett komplett <em>besökssystem</em>. Utan moln och månadsavgifter.</h1>
-<p class="lead">Arrivo är ett svenskt besökssystem för företag som vill hantera incheckning, utcheckning, värdnotifieringar, historik och utrymningslistor på ett enkelt sätt. Systemet körs lokalt i ert eget nätverk och kärnfunktionerna fungerar utan internet.</p>
+<p class="lead">Arrivo by DHEX är ett svenskt besökssystem för företag som vill hantera incheckning, utcheckning, värdnotifieringar, historik och utrymningslistor på ett enkelt sätt. Systemet körs lokalt i ert eget nätverk och kärnfunktionerna fungerar utan internet.</p>
 <div class="actions">
 <a class="btn main" href="mailto:sales@dhexab.com?subject=Offert%20Arrivo">Be om offert ↗</a>
 <a class="btn" href="#funktioner">Utforska funktioner ↓</a>
 </div>
 </div>
-<div class="hero-product-brand"><img src="assets/arrivo-logo.png" alt="Arrivo – Visitor Management" width="330" height="123"></div>
+<div class="hero-product-brand"><img src="../assets/arrivo-logo.png" alt="Arrivo by DHEX – Besökssystem" width="330" height="123"></div>
 </div>
 <div class="trust">
 <div><strong>För företag</strong> Industri, lager, kontor och receptioner</div>
 <div><strong>Lokal drift</strong> Egen utrustning, eget nätverk, egen kontroll</div>
 <div><strong>Ingen månadskostnad</strong> Engångslicens utan abonnemang</div>
 <div><strong>Utrymning</strong> Aktuell lista över vilka som är på plats</div>
-<div><strong>Byggt i Sverige</strong> Support och offert direkt från DHEX AB</div>
+<div><strong>Byggt i Sverige</strong> Svensk och engelsk support direkt från DHEX AB</div>
 </div>
 </div>
 </header>
@@ -423,7 +449,7 @@
 <div class="showcase-browser">
 <div class="browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><span class="browser-url">arrivo.local / administration</span><span class="browser-badge">Produktförevisning</span></div>
 <div class="app-shell">
-<div class="app-topbar"><img alt="Arrivo" class="app-logo" src="assets/arrivo-logo.png"/><span class="app-demo-site">Visningsmiljö</span><span class="app-top-action">Administration</span></div>
+<div class="app-topbar"><img alt="Arrivo" class="app-logo" src="../assets/arrivo-logo.png"/><span class="app-demo-site">Visningsmiljö</span><span class="app-top-action">Administration</span></div>
 <div aria-labelledby="tab-overview" class="showcase-screen" id="showcase-screen" role="tabpanel">
 <div class="app-title-row"><h3>Översikt</h3><span class="app-subtle">Uppdateras automatiskt</span></div>
 <div class="metric-grid"><div class="metric-box"><span>Besökare på plats</span><strong>7</strong><small>Aktuellt antal</small></div><div class="metric-box"><span>Besök idag</span><strong>18</strong><small>Registrerade besök</small></div><div class="metric-box"><span>Avslutade besök</span><strong>11</strong><small>Idag</small></div></div>
@@ -454,8 +480,8 @@
 <p>Era besöksuppgifter stannar hos er. Arrivo körs lokalt på er egen utrustning och lagrar informationen i ert eget nätverk. Ni behåller kontrollen över uppgifterna utan att vara beroende av en extern molntjänst. Externa integrationer som ni själva aktiverar kan överföra information till respektive tjänst.</p>
 </article>
 <article class="reason">
-<h3>12 månaders service ingår</h3>
-<p>Support och service ingår under de första sex månaderna. Ni väljer själva om ni vill köpa framtida större versionsuppgraderingar.</p>
+<h3>6 månaders service ingår</h3>
+<p>Support och service på svenska och engelska ingår under de första sex månaderna. Ni väljer själva om ni vill köpa framtida större versionsuppgraderingar.</p>
 </article>
 <article class="reason">
 <h3>Flexibilitet över tid</h3>
@@ -509,6 +535,10 @@
 <p>Nej. Arrivo säljs som engångslicens. Pris lämnas på förfrågan och 6 månaders service och support ingår från köpet.</p>
 </details>
 <details>
+<summary>Får vi support på svenska?</summary>
+<p>Ja. Support ges på både svenska och engelska, direkt från DHEX AB i Sverige. Sex månaders service och support ingår i licensen.</p>
+</details>
+<details>
 <summary>Kan vi använda flera entréer?</summary>
 <p>Ja. Varje fast ingång kan få en egen kioskadress, vilket gör att ni kan skilja på exempelvis reception, lager och produktion.</p>
 </details>
@@ -539,7 +569,7 @@
 <div class="container">
 <div class="cta">
 <div>
-<h2>Vill du se hur Arrivo kan passa hos er?</h2>
+<h2>Vill du se hur Arrivo by DHEX kan passa hos er?</h2>
 <p>Kontakta DHEX AB för offert, frågor eller demo. Vi hjälper gärna till att diskutera upplägg, drift och vilka funktioner som passar er verksamhet.</p>
 </div>
 <a class="btn main" href="mailto:sales@dhexab.com?subject=Fr%C3%A5ga%20om%20Arrivo">sales@dhexab.com</a>
@@ -558,7 +588,7 @@ const scenes = {
   history: { label:'HISTORIK', title:'Sökbara besök och smidig export', description:'Filtrera efter datum, värd eller entré och exportera information till Excel eller CSV när det behövs.', html:`<div class="app-title-row"><h3>Historik</h3><span class="app-subtle">Besök och export</span></div><div class="demo-controls"><span class="demo-input">Datumintervall</span><span class="demo-input">Namn eller företag</span><span class="demo-action alt">Exportera Excel</span><span class="demo-action">Visa</span></div><table class="demo-table"><thead><tr><th>Besök</th><th>Entré</th><th>Incheckad</th><th>Utcheckad</th></tr></thead><tbody><tr><td>Besökare 01</td><td>Reception</td><td>09:14</td><td>10:03</td></tr><tr><td>Besökare 02</td><td>Lager</td><td>10:21</td><td>11:05</td></tr><tr><td>Grupp (4 personer)</td><td>Produktion</td><td>12:00</td><td>13:08</td></tr><tr><td>Besökare 03</td><td>Reception</td><td>14:15</td><td>14:58</td></tr></tbody></table>`},
   hosts: { label:'VÄRDAR', title:'Rätt person får besked direkt', description:'Administrera kontaktpersoner, deras status och hur de vill bli notifierade vid besök. E-post och Teams finns som alternativ.', html:`<div class="app-title-row"><h3>Värdar</h3><span class="demo-action alt">Importera CSV</span></div><div class="demo-cols"><div class="demo-feature-box"><h4>Värdregister</h4><div class="visitor-row"><div class="avatar-placeholder">01</div><div><strong>Värd 01</strong><small>Reception</small></div><span class="demo-status">Aktiv</span></div><div class="visitor-row"><div class="avatar-placeholder">02</div><div><strong>Värd 02</strong><small>Produktion</small></div><span class="demo-status">Aktiv</span></div><div class="visitor-row"><div class="avatar-placeholder">03</div><div><strong>Värd 03</strong><small>Logistik</small></div><span class="demo-status">Aktiv</span></div></div><div class="demo-feature-box"><h4>Notiser vid incheckning</h4><span class="demo-checkbox">Skicka e-post</span><span class="demo-checkbox">Skicka Microsoft Teams-meddelande</span><p>Ställ in notifieringar per värd.</p><div class="demo-field">Språk: Svenska</div></div></div>`},
   entrances: { label:'ENTRÉER', title:'En egen kiosk för varje entré', description:'Skapa separata entréer med egna lokala kioskadresser. Besöksregistreringen visar var gästerna checkade in.', html:`<div class="app-title-row"><h3>Entréer</h3><span class="app-subtle">Tre aktiva entréer</span></div><div class="demo-cols"><div class="demo-feature-box"><h4>Allmän incheckning</h4><p>Gemensam kioskadress för besöksregistrering i det lokala nätverket.</p><span class="demo-link">arrivo.local:8420/entre</span></div><div class="demo-feature-box"><h4>Lokal anslutning</h4><p>Varje surfplatta öppnar rätt entréadress i en vanlig webbläsare.</p><span class="demo-status">Lokal drift</span></div></div><div style="height:13px"></div><table class="demo-table"><thead><tr><th>Entré</th><th>Kioskadress</th><th>Status</th><th> </th></tr></thead><tbody><tr><td>Reception</td><td>/entre/reception</td><td><span class="demo-status">Aktiv</span></td><td>Redigera</td></tr><tr><td>Lager</td><td>/entre/lager</td><td><span class="demo-status">Aktiv</span></td><td>Redigera</td></tr><tr><td>Produktion</td><td>/entre/produktion</td><td><span class="demo-status">Aktiv</span></td><td>Redigera</td></tr></tbody></table>`},
-  appearance: { label:'UTSEENDE', title:'En reception med er egen grafiska profil', description:'Anpassa kioskens logotyp, färger, språk och innehåll. Förhandsgranska utseendet innan du publicerar ändringarna.', html:`<div class="app-title-row"><h3>Utseende</h3><span class="app-subtle">Förhandsvisning</span></div><div class="demo-cols" style="grid-template-columns:.8fr 1.2fr"><div class="demo-feature-box"><h4>Tema och färger</h4><p>Färdiga teman</p><div class="demo-field">Standard · Mörkt · Natur</div><p>Primärfärg</p><div class="demo-field"><span class="color-swatch"></span>#8BD3A8</div><p>Språk</p><div class="demo-field">Svenska / English</div></div><div class="appearance-preview"><img src="assets/arrivo-logo.png" alt="Arrivo – riktig logotyp"><strong>VÄLKOMMEN</strong><div class="demo-buttons"><span>CHECKA IN</span><span>CHECKA UT</span></div></div></div>`},
+  appearance: { label:'UTSEENDE', title:'En reception med er egen grafiska profil', description:'Anpassa kioskens logotyp, färger, språk och innehåll. Förhandsgranska utseendet innan du publicerar ändringarna.', html:`<div class="app-title-row"><h3>Utseende</h3><span class="app-subtle">Förhandsvisning</span></div><div class="demo-cols" style="grid-template-columns:.8fr 1.2fr"><div class="demo-feature-box"><h4>Tema och färger</h4><p>Färdiga teman</p><div class="demo-field">Standard · Mörkt · Natur</div><p>Primärfärg</p><div class="demo-field"><span class="color-swatch"></span>#8BD3A8</div><p>Språk</p><div class="demo-field">Svenska / English</div></div><div class="appearance-preview"><img src="../assets/arrivo-logo.png" alt="Arrivo – riktig logotyp"><strong>VÄLKOMMEN</strong><div class="demo-buttons"><span>CHECKA IN</span><span>CHECKA UT</span></div></div></div>`},
   settings: { label:'INSTÄLLNINGAR', title:'Styr hur systemet fungerar i vardagen', description:'Anpassa plats, tidszon, kioskens återställning och automatiska utcheckningar. Fler inställningar finns för språk, API, GDPR och backup.', html:`<div class="app-title-row"><h3>Inställningar</h3><span class="app-subtle">Allmänt · Språk · Notiser · GDPR</span></div><div class="demo-cols"><div class="demo-feature-box"><h4>Plats och kiosk</h4><p>Platsens namn</p><div class="demo-field">Visningsmiljö</div><p>Tidszon</p><div class="demo-field">Europe/Stockholm</div><p>Kiosk går tillbaka till start</p><div class="demo-field">60 sekunder</div></div><div class="demo-feature-box"><h4>Automatisk utcheckning</h4><span class="demo-checkbox">Aktivera automatisk utcheckning</span><p>Tidpunkt</p><div class="demo-field">04:00</div><h4 style="margin-top:18px">Säkerhet och data</h4><p>Inställningar för konton, GDPR, backup och återställning.</p></div></div>`}
 };
 const tabs = [...document.querySelectorAll('.showcase-tab')];
