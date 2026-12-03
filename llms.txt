@@ -14,6 +14,12 @@
 - [Utrymningslista för besökare – så vet ni vem som är i byggnaden](https://dhexab.com/artiklar/utrymningslista-besokare/): Vid en brand eller utrymning måste ni snabbt veta vilka besökare som är på plats. Så fungerar en digital utrymningslista och vad den bör innehålla.
 - [Molnbaserat eller lokalt besökssystem – vad passar er?](https://dhexab.com/artiklar/molnbaserat-eller-lokalt-besokssystem/): Ska besöksdata ligga i molnet eller i ert eget nätverk? Vi jämför molnbaserade och lokalt installerade besökssystem: kostnad, GDPR, drift och driftsäkerhet.
 
+## Guides (English)
+
+- [Visitor management without monthly fees – what does it really cost?](https://dhexab.com/guides/visitor-management-without-monthly-fees/): Subscription or one-time licence? We calculate what a visitor management system costs over three and five years, and which fees are usually added.
+- [Visitor evacuation list – know who is in the building](https://dhexab.com/guides/visitor-evacuation-list/): In a fire or evacuation you need to know quickly which visitors are on site. How a digital evacuation list works and what it should contain.
+- [Cloud or on-premise visitor management – which suits you?](https://dhexab.com/guides/cloud-vs-on-premise-visitor-management/): Should visitor data live in the cloud or on your own network? We compare cloud-based and locally installed visitor management systems: cost, GDPR, operation and reliability.
+
 ## English summary
 
 DHEX AB is a Swedish software studio (founded 2023, org. no. 559418-9143). Products: Arrivo by DHEX, a self-hosted visitor management system with a one-time licence (SEK 14,900 excl. VAT) and support in Swedish and English ([details](https://dhexab.com/arrivo/)); Dhex Lock, an Android kiosk mode app; and Cookie Blaster, a kids' puzzle game. Contact: support@dhexab.com

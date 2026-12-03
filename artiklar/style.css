@@ -113,3 +113,4 @@ footer {
 .list a span { color: var(--soft); font-size: 0.95em; }
 .list a:hover { outline: 2px solid var(--accent); }
 .meta { color: var(--soft); font-size: 0.9em; margin-top: 0.4em; }
+.tabs a[hreflang] { border: 1px solid rgba(255, 255, 255, 0.35); }
