@@ -8,6 +8,12 @@
 - [Dhex Lock](https://dhexab.com/dhex-lock/): kioskläge-app för Android som låser en surfplatta eller telefon till en webbsida, en app eller en medieloop. Har ett lokalt API.
 - Cookie Blaster: blockpussel för barn till Android och iOS. Fungerar offline, inga konton, inga köp i appen.
 
+## Guider (svenska)
+
+- [Besökssystem utan månadsavgift – vad kostar det egentligen?](https://dhexab.com/artiklar/besokssystem-utan-manadsavgift/): Abonnemang eller engångslicens? Vi räknar på vad ett besökssystem kostar över tre och fem år, och vilka avgifter som brukar tillkomma.
+- [Utrymningslista för besökare – så vet ni vem som är i byggnaden](https://dhexab.com/artiklar/utrymningslista-besokare/): Vid en brand eller utrymning måste ni snabbt veta vilka besökare som är på plats. Så fungerar en digital utrymningslista och vad den bör innehålla.
+- [Molnbaserat eller lokalt besökssystem – vad passar er?](https://dhexab.com/artiklar/molnbaserat-eller-lokalt-besokssystem/): Ska besöksdata ligga i molnet eller i ert eget nätverk? Vi jämför molnbaserade och lokalt installerade besökssystem: kostnad, GDPR, drift och driftsäkerhet.
+
 ## English summary
 
 DHEX AB is a Swedish software studio (founded 2023, org. no. 559418-9143). Products: Arrivo by DHEX, a self-hosted visitor management system with a one-time licence (SEK 14,900 excl. VAT) and support in Swedish and English ([details](https://dhexab.com/arrivo/)); Dhex Lock, an Android kiosk mode app; and Cookie Blaster, a kids' puzzle game. Contact: support@dhexab.com
